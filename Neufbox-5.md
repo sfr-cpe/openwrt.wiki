@@ -1,3 +1,6 @@
+# Hardware information
+TODO
+
 # Image generation
 Clone the neufbox5 branch.
 
@@ -29,5 +32,5 @@ tftpboot 100000 root; protect off 0xbef80000 0xbfafffff; erase 0xbef80000 0xbfaf
 ```
 
 # Flash from Linux
-You can either use OpenWRT sysupgrade tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash firmware* page.
+You can either use OpenWRT *sysupgrade* tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash Firmware* page.
 
