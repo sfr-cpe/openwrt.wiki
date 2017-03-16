@@ -3,7 +3,8 @@
 ## Image generation
 Clone the neufbox5 branch.
 
-Configure the following items in the menuconfig : 
+Configure the following items in the menuconfig :
+```
 *Target System --->*
   (X) Cavium Networks Octeon
 *Target Profile --->*
@@ -11,6 +12,7 @@ Configure the following items in the menuconfig :
 *Target Images  --->*
   [*] squashfs --->
      (64) Block size (in KiB)
+```
 
 ## Flash from bootloader
 Execute the following commands from the OpenWRT repository to put the rootfs in the /tftpboot directory :
