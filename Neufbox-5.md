@@ -31,6 +31,7 @@ Flash the rootfs :
 ```
 tftpboot 100000 root; protect off 0xbef80000 0xbfafffff; erase 0xbef80000 0xbfafffff; cp.b $(fileaddr) 0xbef80000 $(filesize)
 ```
+To run the newly flashed firmware, you can reboot using the *reset* command or type *run bootcmd* to immediately load and start the kernel.
 
 # Flash from Linux
 When you have flashed the firmware once from the bootloader, you can use easier ways to upgrade it.  
