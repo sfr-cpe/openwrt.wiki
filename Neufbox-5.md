@@ -5,11 +5,11 @@ Clone the neufbox5 branch.
 
 Configure the following items in the menuconfig :
 ```
-*Target System --->*
+Target System --->
   (X) Cavium Networks Octeon
-*Target Profile --->*
+Target Profile --->
   (X) SFR Neufbox 5
-*Target Images  --->*
+Target Images  --->
   [*] squashfs --->
      (64) Block size (in KiB)
 ```
