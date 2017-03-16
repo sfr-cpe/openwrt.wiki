@@ -1,7 +1,4 @@
-# Neufbox 5
-
-## Image generation
-
+# Image generation
 Clone the neufbox5 branch.
 
 Configure the following items in the menuconfig :
@@ -15,7 +12,7 @@ Target Images  --->
      (64) Block size (in KiB)
 ```
 
-## Flash from bootloader
+# Flash from bootloader
 Execute the following commands from the OpenWRT repository to put the rootfs in the /tftpboot directory :
 ```
 tar -xf bin/octeon/openwrt-octeon-neufbox5-squashfs-sysupgrade.tar -C /tmp && mv /tmp/sysupgrade-neufbox5/kernel /tftpboot && mv /tmp/sysupgrade-neufbox5/root /tftpboot
