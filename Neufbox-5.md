@@ -16,12 +16,13 @@ Target Images  --->
 ```
 
 # Flash from bootloader
+You have to flash the OpenWRT firmware from the bootloader on the first time.  
 Execute the following commands from the OpenWRT repository to put the rootfs in the /tftpboot directory :
 ```
 tar -xf bin/octeon/openwrt-octeon-neufbox5-squashfs-sysupgrade.tar -C /tmp && mv /tmp/sysupgrade-neufbox5/kernel /tftpboot && mv /tmp/sysupgrade-neufbox5/root /tftpboot
 ```
 
-Execute the following commands on U-Boot :
+Execute the following commands from U-Boot :  
 Flash the kernel :
 ```
 tftpboot 100000 kernel; protect off 0xbec80000 0xbef7ffff; erase 0xbec80000 0xbef7ffff; cp.b $(fileaddr) 0xbec80000 $(filesize)
@@ -32,5 +33,6 @@ tftpboot 100000 root; protect off 0xbef80000 0xbfafffff; erase 0xbef80000 0xbfaf
 ```
 
 # Flash from Linux
+When you have flashed the firmware once from the bootloader, you can use easier ways to upgrade it.  
 You can either use OpenWRT *sysupgrade* tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash Firmware* page.
 
