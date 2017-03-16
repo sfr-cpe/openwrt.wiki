@@ -1,6 +1,7 @@
 # Neufbox 5
 
 ## Image generation
+
 Clone the neufbox5 branch.
 
 Configure the following items in the menuconfig :
