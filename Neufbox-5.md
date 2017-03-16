@@ -28,3 +28,6 @@ Flash the rootfs :
 tftpboot 100000 root; protect off 0xbef80000 0xbfafffff; erase 0xbef80000 0xbfafffff; cp.b $(fileaddr) 0xbef80000 $(filesize)
 ```
 
+# Flash from Linux
+You can either use OpenWRT sysupgrade tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash firmware* page.
+
