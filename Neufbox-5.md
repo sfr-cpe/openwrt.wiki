@@ -6,6 +6,10 @@ You have to connect to the internal serial port to access the bootloader command
     * RX (you must connect your cable TX here)
     * TX (you must connect your cable TX here)
     * GND
+3. Configure your serial port console (like *picocom* or *minicom* on UNIX, or *putty* on Windows) to the following baud rate :
+    * 115200 bit/s
+    * no parity
+    * 1 stop bit
 
 # Generating image
 Clone the neufbox5 branch.
