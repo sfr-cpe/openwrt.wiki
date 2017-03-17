@@ -29,7 +29,7 @@ Target Images  --->
 **Warning :** flashing the OpenWRT firmware will prevent your Neufbox 5 to connect to the SFR network.
 
 ## Upgrade from bootloader
-You have to flash the OpenWRT firmware from the bootloader on the first time.  
+Default SFR firmware is not able to flash this firmware, so you have to flash the OpenWRT firmware from the bootloader on the first time.  
 Execute the following commands from the OpenWRT repository to put the rootfs in the /tftpboot directory :
 ```
 tar -xf bin/octeon/openwrt-octeon-neufbox5-squashfs-sysupgrade.tar -C /tmp && mv /tmp/sysupgrade-neufbox5/kernel /tftpboot && mv /tmp/sysupgrade-neufbox5/root /tftpboot
