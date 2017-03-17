@@ -1,7 +1,7 @@
-# Hardware information
+# Connecting to the serial port
 TODO
 
-# Image generation
+# Generating image
 Clone the neufbox5 branch.
 
 Configure the following items in the menuconfig :
@@ -15,7 +15,10 @@ Target Images  --->
      (64) Block size (in KiB)
 ```
 
-# Flash from bootloader
+# Upgrading firmware
+**Warning :** flashing the OpenWRT firmware will prevent your Neufbox 5 to connect to the SFR network.
+
+## Upgrade from bootloader
 You have to flash the OpenWRT firmware from the bootloader on the first time.  
 Execute the following commands from the OpenWRT repository to put the rootfs in the /tftpboot directory :
 ```
@@ -33,7 +36,10 @@ tftpboot 100000 root; protect off 0xbef80000 0xbfafffff; erase 0xbef80000 0xbfaf
 ```
 To run the newly flashed firmware, you can reboot using the *reset* command or type *run bootcmd* to immediately load and start the kernel.
 
-# Flash from Linux
+## Upgrade from Linux
 When you have flashed the firmware once from the bootloader, you can use easier ways to upgrade it.  
 You can either use OpenWRT *sysupgrade* tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash Firmware* page.
+
+# Hardware information
+TODO
 
