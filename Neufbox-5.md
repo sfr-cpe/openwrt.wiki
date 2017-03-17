@@ -1,4 +1,6 @@
 # Connecting to the serial port
+You have to connect to the internal serial port to access the bootloader command line.
+1. Disassemble the Neufbox 5 case (there are 4 screws located under the 4 rubber pads).
 TODO
 
 # Generating image
