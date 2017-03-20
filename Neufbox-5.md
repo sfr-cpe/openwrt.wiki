@@ -51,5 +51,20 @@ When you have flashed the firmware once from the bootloader, you can use easier 
 You can either use OpenWRT *sysupgrade* tool to upgrade the router firmware from command line or the Luci web interface *Backup/Flash Firmware* page.
 
 # Hardware information
-TODO
+## Buttons
+How to access to a button from shell code :
+1. Export the GPIO the button is connected to. For instance, if you want to access to the WiFi button (connected to GPIO 11), execute the following command :
+```
+echo 11 > /sys/class/gpio/export
+```
+A subdirectory called `gpio11` must appear in the `/sys/class/gpio` directory.
+2. Read `/sys/class/gpio/gpio11/value` file to get the button value. Buttons are active low, so a value of 0 tells the button is pressed and a value of 1 tells the button is released.
+
+Here are all available buttons :
+Button name | GPIO number
+-------------------------
+WiFi | 11
+Reset | 12
+Service | 13
+
 
