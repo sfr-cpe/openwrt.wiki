@@ -52,17 +52,19 @@ You can either use OpenWRT *sysupgrade* tool to upgrade the router firmware from
 
 # Hardware information
 ## Buttons
-How to access to a button from shell code :
-1. Export the GPIO the button is connected to. For instance, if you want to access to the WiFi button (connected to GPIO 11), execute the following command :
+How to access to a button from shell code :  
+1. Export the GPIO the button is connected to by writing the desired GPIO number to `/sys/class/gpio`.
+2. Read `/sys/class/gpio/gpio<GPIO number>/value` file to get the button value. Buttons are active low, so a value of 0 tells the button is pressed and a value of 1 tells the button is released.
+
+For instance, if you want to access to the WiFi button (connected to GPIO 11), execute the following command :
 ```
 echo 11 > /sys/class/gpio/export
 ```
-A subdirectory called `gpio11` must appear in the `/sys/class/gpio` directory.
-2. Read `/sys/class/gpio/gpio11/value` file to get the button value. Buttons are active low, so a value of 0 tells the button is pressed and a value of 1 tells the button is released.
+A subdirectory called `gpio11` must appear in the `/sys/class/gpio` directory. You can now read `/sys/class/gpio11/value`.
 
 Here are all available buttons :
 Button name | GPIO number
--------------------------
+------------|------------
 WiFi | 11
 Reset | 12
 Service | 13
