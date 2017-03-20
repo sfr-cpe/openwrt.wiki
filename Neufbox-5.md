@@ -62,8 +62,7 @@ echo 11 > /sys/class/gpio/export
 ```
 A subdirectory called `gpio11` must appear in the `/sys/class/gpio` directory. You can now read `/sys/class/gpio11/value`.
 
-
-Here are all available buttons :
+Here are all available buttons :  
 Button name | GPIO number
 ------------|------------
 WiFi | 11
