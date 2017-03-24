@@ -12,8 +12,11 @@ You have to connect to the internal serial port to access the bootloader command
     * 1 stop bit
 
 # Generating image
-Clone the neufbox5 branch.
-
+Clone the neufbox5 branch:
+```
+git clone https://github.com/sfr-cpe/openwrt.git
+cd openwrt/
+```
 Configure the following items in the menuconfig :
 ```
 Target System --->
@@ -23,6 +26,11 @@ Target Profile --->
 Target Images  --->
   [*] squashfs --->
      (64) Block size (in KiB)
+```
+
+Compile the firmware
+```
+make -j$(cat /proc/cpuinfo|grep processor|wc -l)
 ```
 
 # Upgrading firmware
