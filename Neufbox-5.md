@@ -12,9 +12,9 @@ You have to connect to the internal serial port to access the bootloader command
     * 1 stop bit
 
 # Generating image
-Clone the neufbox5 branch:
+Clone the neufbox5 branch :
 ```
-git clone https://github.com/sfr-cpe/openwrt.git
+git clone https://github.com/sfr-cpe/openwrt.git -b neufbox5
 cd openwrt/
 ```
 Configure the following items in the menuconfig :
