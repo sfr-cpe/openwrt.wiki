@@ -78,7 +78,7 @@ WiFi | 11
 Reset | 12
 Service | 13
 
-## Leds
+## Leds
 
 Service led (the RGB one) is directly connected to the SoC through GPIOs. All three leds are active low. Below are the GPIOs the leds are connected to :
 
