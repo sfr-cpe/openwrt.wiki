@@ -4,7 +4,7 @@ You have to connect to the internal serial port to access the bootloader command
 2. Find J11 pin header, it is located near to the USB ports. Here is the pinout, starting from the pin nearer from the PCB edge (the upper pin if the USB ports are on your right). Pins use 3.3V TTL voltage levels.
     * Vcc
     * RX (you must connect your cable TX here)
-    * TX (you must connect your cable TX here)
+    * TX (you must connect your cable RX here)
     * GND
 3. Configure your serial port console (like *picocom* or *minicom* on UNIX, or *putty* on Windows) to the following baud rate :
     * 115200 bit/s
